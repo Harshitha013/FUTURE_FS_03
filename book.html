@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Appointment — ClinicCare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">ClinicCare</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="book.html" class="active">Book</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cta phone" href="tel:7338663453">Call Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section container">
+    <h1>Book an Appointment</h1>
+    <form id="appointmentForm" class="form-grid" novalidate>
+      <label>Patient Name<input type="text" name="name" id="name" required /><small class="error" id="err-name"></small></label>
+      <label>Phone<input type="tel" name="phone" id="phone" placeholder="+1234567890" required /><small class="error" id="err-phone"></small></label>
+      <label>Email<input type="email" name="email" id="email" required /><small class="error" id="err-email"></small></label>
+      <label>Select Doctor<select id="doctor" name="doctor" required><option value="">— Choose —</option><option>Dr. Asha Rao — Family Physician</option><option>Dr. Sameer Iyer — Pediatrician</option><option>Dr. Maya Patel — Dentist</option></select><small class="error" id="err-doctor"></small></label>
+      <label>Date<input type="date" id="date" name="date" required /><small class="error" id="err-date"></small></label>
+      <label>Time<input type="time" id="time" name="time" required /><small class="error" id="err-time"></small></label>
+      <label class="full">Message / Health concern<textarea id="message" name="message" rows="4"></textarea></label>
+      <div class="form-actions full"><button type="submit" class="btn primary">Submit</button><button type="reset" class="btn outline">Reset</button></div>
+      <div id="formSuccess" class="form-success" role="status" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> ClinicCare</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
